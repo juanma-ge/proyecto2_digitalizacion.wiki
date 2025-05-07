@@ -10,3 +10,4 @@ A lightweight football (soccer) simulation game that replicates season gameplay 
 - Persistent save system
 - 6 European leagues
 
+URL from Linkedin: www.linkedin.com/in/juan-manuel-gómez-estudillo-788b89209
